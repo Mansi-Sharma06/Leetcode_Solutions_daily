@@ -2708,6 +2708,7 @@ daily leetcode solution available
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2685-count-the-number-of-complete-components/) | Medium |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2976-minimum-cost-to-convert-string-i) |
@@ -2734,6 +2735,7 @@ daily leetcode solution available
 | [1559-detect-cycles-in-2d-grid](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1559-detect-cycles-in-2d-grid/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1722-minimize-hamming-distance-after-swap-operations/) | Medium |
+| [2076-process-restricted-friend-requests](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 | [2573-find-the-string-with-lcp](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2573-find-the-string-with-lcp/) | Hard |
 | [2685-count-the-number-of-complete-components](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2685-count-the-number-of-complete-components/) | Medium |
