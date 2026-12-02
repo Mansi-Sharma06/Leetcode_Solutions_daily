@@ -99,6 +99,7 @@ daily leetcode solution available
 | [1140-stone-game-ii](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1140-stone-game-ii/) | Medium |
 | [1147-flip-columns-for-maximum-number-of-equal-rows](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1147-flip-columns-for-maximum-number-of-equal-rows) |
 | [1200-minimum-absolute-difference](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1200-minimum-absolute-difference) |
+| [1202-smallest-string-with-swaps](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1227-number-of-equivalent-domino-pairs](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1227-number-of-equivalent-domino-pairs) |
 | [1254-number-of-closed-islands](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1256-rank-transform-of-an-array](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1256-rank-transform-of-an-array) |
@@ -971,6 +972,7 @@ daily leetcode solution available
 | [1147-flip-columns-for-maximum-number-of-equal-rows](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1147-flip-columns-for-maximum-number-of-equal-rows) |
 | [1160-letter-tile-possibilities](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1160-letter-tile-possibilities) |
 | [1189-maximum-number-of-balloons](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1189-maximum-number-of-balloons/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1218-lowest-common-ancestor-of-deepest-leaves](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1218-lowest-common-ancestor-of-deepest-leaves) |
 | [1227-number-of-equivalent-domino-pairs](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1227-number-of-equivalent-domino-pairs) |
 | [1256-rank-transform-of-an-array](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1256-rank-transform-of-an-array) |
@@ -1176,6 +1178,7 @@ daily leetcode solution available
 | [1189-maximum-number-of-balloons](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 | [1197-parsing-a-boolean-expression](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1197-parsing-a-boolean-expression) |
+| [1202-smallest-string-with-swaps](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1264-maximum-number-of-words-you-can-type](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1264-maximum-number-of-words-you-can-type) |
 | [1302-delete-characters-to-make-fancy-string](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1302-delete-characters-to-make-fancy-string) |
 | [1304-longest-happy-string](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1304-longest-happy-string) |
@@ -1478,6 +1481,7 @@ daily leetcode solution available
 | [1018-largest-perimeter-triangle](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1018-largest-perimeter-triangle) |
 | [1096-brace-expansion-ii](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1200-minimum-absolute-difference](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1200-minimum-absolute-difference) |
+| [1202-smallest-string-with-swaps](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1256-rank-transform-of-an-array](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1256-rank-transform-of-an-array) |
 | [1288-remove-covered-intervals](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1288-remove-covered-intervals/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1331-rank-transform-of-an-array/) | Easy |
@@ -1894,6 +1898,7 @@ daily leetcode solution available
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 | [1093-recover-a-tree-from-preorder-traversal](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1093-recover-a-tree-from-preorder-traversal) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
+| [1202-smallest-string-with-swaps](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1218-lowest-common-ancestor-of-deepest-leaves](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1218-lowest-common-ancestor-of-deepest-leaves) |
 | [1254-number-of-closed-islands](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1267-count-servers-that-communicate/) | Medium |
@@ -2472,6 +2477,7 @@ daily leetcode solution available
 | [0945-snakes-and-ladders](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/0945-snakes-and-ladders) |
 | [1096-brace-expansion-ii](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
+| [1202-smallest-string-with-swaps](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1218-lowest-common-ancestor-of-deepest-leaves](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1218-lowest-common-ancestor-of-deepest-leaves) |
 | [1254-number-of-closed-islands](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1267-count-servers-that-communicate/) | Medium |
@@ -2736,6 +2742,7 @@ daily leetcode solution available
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1391-check-if-there-is-a-valid-path-in-a-grid/) | Medium |
