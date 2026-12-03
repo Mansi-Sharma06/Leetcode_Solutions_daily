@@ -1899,6 +1899,7 @@ daily leetcode solution available
 | [1093-recover-a-tree-from-preorder-traversal](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1093-recover-a-tree-from-preorder-traversal) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1218-lowest-common-ancestor-of-deepest-leaves](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1218-lowest-common-ancestor-of-deepest-leaves) |
 | [1254-number-of-closed-islands](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1267-count-servers-that-communicate/) | Medium |
@@ -2478,6 +2479,7 @@ daily leetcode solution available
 | [1096-brace-expansion-ii](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1218-lowest-common-ancestor-of-deepest-leaves](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1218-lowest-common-ancestor-of-deepest-leaves) |
 | [1254-number-of-closed-islands](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1267-count-servers-that-communicate/) | Medium |
@@ -2627,6 +2629,7 @@ daily leetcode solution available
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0820-find-eventual-safe-states](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/0820-find-eventual-safe-states) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1558-course-schedule-iv](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1558-course-schedule-iv) |
 | [1986-largest-color-value-in-a-directed-graph](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1986-largest-color-value-in-a-directed-graph) |
 | [2090-number-of-ways-to-arrive-at-destination](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2090-number-of-ways-to-arrive-at-destination) |
@@ -2721,6 +2724,7 @@ daily leetcode solution available
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [2076-process-restricted-friend-requests](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2685-count-the-number-of-complete-components/) | Medium |
@@ -2831,4 +2835,8 @@ daily leetcode solution available
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1201-ugly-number-iii/) | Medium |
+## Directed Acyclic Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 <!---LeetCode Topics End-->
