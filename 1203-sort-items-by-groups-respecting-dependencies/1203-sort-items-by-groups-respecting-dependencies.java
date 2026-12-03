@@ -1,50 +1,85 @@
 class Solution {
-  public int[] sortItems(int n, int m, int[] group, List<List<Integer>> beforeItems) {
-    List<Integer>[] graph = new List[n + m];
-    int[] inDegree = new int[n + m];
+    private List<Integer> topoSort(List<List<Integer>> graph, int[] inDegree) {
+        int count = graph.size();
+        Queue<Integer> queue = new ArrayDeque<>();
+        List<Integer> order = new ArrayList<>(count);
 
-    for (int i = 0; i < graph.length; ++i)
-      graph[i] = new ArrayList<>();
+        for (int i = 0; i < count; i++) {
+            if (inDegree[i] == 0) {
+                queue.offer(i);
+            }
+        }
 
-    // Build graph. by remapping k-th group to k + n imaginary node
-    for (int i = 0; i < group.length; ++i) {
-      if (group[i] == -1)
-        continue;
-      graph[group[i] + n].add(i);
-      ++inDegree[i];
+        while (!queue.isEmpty()) {
+            int curr = queue.poll();
+            order.add(curr);
+            for (int neighbor : graph.get(curr)) {
+                if (--inDegree[neighbor] == 0) {
+                    queue.offer(neighbor);
+                }
+            }
+        }
+
+        return order.size() == count ? order : Collections.emptyList();
     }
 
-    for (int i = 0; i < beforeItems.size(); ++i)
-      for (final int b : beforeItems.get(i)) {
-        final int u = group[b] == -1 ? b : group[b] + n;
-        final int v = group[i] == -1 ? i : group[i] + n;
-        if (u == v) { // Already in the same group
-          graph[b].add(i);
-          ++inDegree[i];
-        } else {
-          graph[u].add(v);
-          ++inDegree[v];
+    public int[] sortItems(int n, int m, int[] group, List<List<Integer>> beforeItems) {
+        int groupCount = m;
+        for (int i = 0; i < n; i++) {
+            if (group[i] == -1) {
+                group[i] = groupCount++;
+            }
         }
-      }
 
-    // Topology
-    List<Integer> ans = new ArrayList<>();
+        List<List<Integer>> itemGraph = new ArrayList<>(n);
+        List<List<Integer>> groupGraph = new ArrayList<>(groupCount);
+        int[] itemInDegree = new int[n];
+        int[] groupInDegree = new int[groupCount];
 
-    for (int i = 0; i < n + m; ++i)
-      if (inDegree[i] == 0) // inDegree[i] == -1 means visited
-        dfs(graph, i, inDegree, n, ans);
+        for (int i = 0; i < n; i++) {
+            itemGraph.add(new ArrayList<>());
+        }
+        for (int g = 0; g < groupCount; g++) {
+            groupGraph.add(new ArrayList<>());
+        }
 
-    return ans.size() == n ? ans.stream().mapToInt(Integer::intValue).toArray() : new int[] {};
-  }
+        for (int i = 0; i < n; i++) {
+            int toGroup = group[i];
+            for (int prev : beforeItems.get(i)) {
+                itemGraph.get(prev).add(i);
+                itemInDegree[i]++;
 
-  private void dfs(List<Integer>[] graph, int u, int[] inDegree, int n, List<Integer> ans) {
-    if (u < n)
-      ans.add(u);
+                int fromGroup = group[prev];
+                if (fromGroup != toGroup) {
+                    groupGraph.get(fromGroup).add(toGroup);
+                    groupInDegree[toGroup]++;
+                }
+            }
+        }
 
-    inDegree[u] = -1; // Mark as visited
+        List<Integer> groupOrder = topoSort(groupGraph, groupInDegree);
+        List<Integer> itemOrder = topoSort(itemGraph, itemInDegree);
 
-    for (final int v : graph[u])
-      if (--inDegree[v] == 0)
-        dfs(graph, v, inDegree, n, ans);
-  }
+        if (groupOrder.isEmpty() || itemOrder.isEmpty()) {
+            return new int[0];
+        }
+
+        List<List<Integer>> groupedItems = new ArrayList<>(groupCount);
+        for (int g = 0; g < groupCount; g++) {
+            groupedItems.add(new ArrayList<>());
+        }
+        for (int item : itemOrder) {
+            groupedItems.get(group[item]).add(item);
+        }
+
+        int[] ans = new int[n];
+        int pos = 0;
+        for (int g : groupOrder) {
+            for (int item : groupedItems.get(g)) {
+                ans[pos++] = item;
+            }
+        }
+
+        return ans;
+    }
 }
