@@ -679,6 +679,7 @@ daily leetcode solution available
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3510-minimum-pair-removal-to-sort-array-ii](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/3510-minimum-pair-removal-to-sort-array-ii) |
 | [3555-final-array-state-after-k-multiplication-operations-i](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/3555-final-array-state-after-k-multiplication-operations-i) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3600-find-the-k-th-character-in-string-game-i](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/3600-find-the-k-th-character-in-string-game-i) |
 | [3612-process-string-with-special-operations-i](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3612-process-string-with-special-operations-i/) | Medium |
 | [3614-process-string-with-special-operations-ii](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3614-process-string-with-special-operations-ii/) | Hard |
@@ -1304,6 +1305,7 @@ daily leetcode solution available
 | [3501-maximize-active-section-with-trade-ii](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3518-smallest-palindromic-rearrangement-ii/) | Hard |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3569-count-of-substrings-containing-every-vowel-and-k-consonants-ii](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/3569-count-of-substrings-containing-every-vowel-and-k-consonants-ii) |
 | [3606-coupon-code-validator](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/3606-coupon-code-validator) |
 | [3612-process-string-with-special-operations-i](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3612-process-string-with-special-operations-i/) | Medium |
@@ -2168,6 +2170,7 @@ daily leetcode solution available
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 | [3445-lexicographically-minimum-string-after-removing-stars](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/3445-lexicographically-minimum-string-after-removing-stars) |
 | [3447-clear-digits](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/3447-clear-digits) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3834-minimum-operations-to-convert-all-elements-to-zero](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/3834-minimum-operations-to-convert-all-elements-to-zero) |
 ## Two Pointers
 | Problem Name | Difficulty |
