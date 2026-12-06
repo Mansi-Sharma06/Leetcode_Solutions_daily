@@ -221,6 +221,7 @@ daily leetcode solution available
 | [2089-maximum-matrix-sum](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2089-maximum-matrix-sum) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
+| [2097-valid-arrangement-of-pairs](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2107-find-unique-binary-string](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2107-find-unique-binary-string) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2126-destroying-asteroids](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2126-destroying-asteroids/) | Medium |
@@ -1918,6 +1919,7 @@ daily leetcode solution available
 | [1747-lexicographically-smallest-string-after-applying-operations](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1747-lexicographically-smallest-string-after-applying-operations) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1970-last-day-where-you-can-still-cross) |
 | [2092-find-all-people-with-secret](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2092-find-all-people-with-secret) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2201-valid-arrangement-of-pairs](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2201-valid-arrangement-of-pairs) |
 | [2246-maximum-employees-to-be-invited-to-a-meeting](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2246-maximum-employees-to-be-invited-to-a-meeting) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
@@ -2601,6 +2603,7 @@ daily leetcode solution available
 ## Eulerian Circuit
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2201-valid-arrangement-of-pairs](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2201-valid-arrangement-of-pairs) |
 ## Binary Indexed Tree
 | Problem Name | Difficulty |
@@ -2729,6 +2732,7 @@ daily leetcode solution available
 | ------- | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [2076-process-restricted-friend-requests](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2076-process-restricted-friend-requests/) | Hard |
+| [2097-valid-arrangement-of-pairs](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2685-count-the-number-of-complete-components/) | Medium |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2976-minimum-cost-to-convert-string-i) |
@@ -2842,4 +2846,12 @@ daily leetcode solution available
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+## Eulerian Path
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Semi-Eulerian Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 <!---LeetCode Topics End-->
