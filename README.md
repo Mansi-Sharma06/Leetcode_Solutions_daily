@@ -258,6 +258,7 @@ daily leetcode solution available
 | [2277-count-equal-and-divisible-pairs-in-an-array](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2277-count-equal-and-divisible-pairs-in-an-array) |
 | [2280-count-good-triplets-in-an-array](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2280-count-good-triplets-in-an-array) |
 | [2292-counting-words-with-a-given-prefix](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2292-counting-words-with-a-given-prefix) |
+| [2295-replace-elements-in-an-array](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2307-replace-non-coprime-numbers-in-array](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2307-replace-non-coprime-numbers-in-array) |
 | [2308-divide-array-into-equal-pairs](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2308-divide-array-into-equal-pairs) |
@@ -658,6 +659,7 @@ daily leetcode solution available
 | [2271-rearrange-array-elements-by-sign](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2271-rearrange-array-elements-by-sign) |
 | [2274-keep-multiplying-found-values-by-two](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2274-keep-multiplying-found-values-by-two) |
 | [2288-count-operations-to-obtain-zero](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2288-count-operations-to-obtain-zero) |
+| [2295-replace-elements-in-an-array](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2324-find-triangular-sum-of-an-array](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2324-find-triangular-sum-of-an-array) |
 | [2343-count-unguarded-cells-in-the-grid](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2343-count-unguarded-cells-in-the-grid) |
 | [2402-meeting-rooms-iii](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2402-meeting-rooms-iii) |
@@ -1025,6 +1027,7 @@ daily leetcode solution available
 | [2220-find-all-possible-recipes-from-given-supplies](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2220-find-all-possible-recipes-from-given-supplies) |
 | [2237-longest-palindrome-by-concatenating-two-letter-words](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2237-longest-palindrome-by-concatenating-two-letter-words) |
 | [2274-keep-multiplying-found-values-by-two](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2274-keep-multiplying-found-values-by-two) |
+| [2295-replace-elements-in-an-array](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2300-construct-string-with-repeat-limit](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2300-construct-string-with-repeat-limit) |
 | [2301-match-substring-after-replacement](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2308-divide-array-into-equal-pairs](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2308-divide-array-into-equal-pairs) |
