@@ -1340,6 +1340,7 @@ daily leetcode solution available
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3872-find-most-frequent-vowel-and-consonant](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/3872-find-most-frequent-vowel-and-consonant) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
+| [3983-subsequence-after-one-replacement](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -2243,6 +2244,7 @@ daily leetcode solution available
 | [3683-find-the-lexicographically-largest-string-from-the-box-i](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/3683-find-the-lexicographically-largest-string-from-the-box-i) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3734-lexicographically-smallest-palindromic-permutation-greater-than-target/) | Hard |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3983-subsequence-after-one-replacement](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
