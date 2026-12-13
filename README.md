@@ -1221,6 +1221,7 @@ daily leetcode solution available
 | [1786-count-the-number-of-consistent-strings](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1786-count-the-number-of-consistent-strings) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1818-maximum-score-from-removing-substrings](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1818-maximum-score-from-removing-substrings) |
+| [1844-replace-all-digits-with-characters](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1871-jump-game-vii](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1871-jump-game-vii/) | Medium |
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1888-minimum-number-of-flips-to-make-the-binary-string-alternating/) | Medium |
 | [1895-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1895-minimum-number-of-operations-to-move-all-balls-to-each-box) |
