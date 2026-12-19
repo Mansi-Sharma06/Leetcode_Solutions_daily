@@ -201,6 +201,7 @@ daily leetcode solution available
 | [1923-sentence-similarity-iii](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1923-sentence-similarity-iii) |
 | [1927-maximum-ascending-subarray-sum](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1927-maximum-ascending-subarray-sum) |
 | [1940-maximum-xor-for-each-query](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1940-maximum-xor-for-each-query) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [1970-last-day-where-you-can-still-cross](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1970-last-day-where-you-can-still-cross) |
 | [1972-rotating-the-box](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1972-rotating-the-box) |
@@ -1235,6 +1236,7 @@ daily leetcode solution available
 | [1915-check-if-one-string-swap-can-make-strings-equal](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1915-check-if-one-string-swap-can-make-strings-equal) |
 | [1923-sentence-similarity-iii](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1923-sentence-similarity-iii) |
 | [1927-sum-game](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1927-sum-game/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [1980-find-unique-binary-string](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1980-find-unique-binary-string/) | Medium |
 | [2021-remove-all-occurrences-of-a-substring](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2021-remove-all-occurrences-of-a-substring) |
@@ -2229,6 +2231,7 @@ daily leetcode solution available
 | [1861-rotating-the-box](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1861-rotating-the-box/) | Medium |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [1923-sentence-similarity-iii](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1923-sentence-similarity-iii) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1972-rotating-the-box](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1972-rotating-the-box) |
 | [2095-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2095-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
