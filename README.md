@@ -225,6 +225,7 @@ daily leetcode solution available
 | [2089-find-target-indices-after-sorting-array](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [2104-sum-of-subarray-ranges](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2107-find-unique-binary-string](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2107-find-unique-binary-string) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2126-destroying-asteroids](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2126-destroying-asteroids/) | Medium |
@@ -2191,6 +2192,7 @@ daily leetcode solution available
 | [1818-maximum-score-from-removing-substrings](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1818-maximum-score-from-removing-substrings) |
 | [2021-remove-all-occurrences-of-a-substring](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2021-remove-all-occurrences-of-a-substring) |
 | [2095-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2095-minimum-number-of-swaps-to-make-the-string-balanced) |
+| [2104-sum-of-subarray-ranges](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 | [2211-count-collisions-on-a-road](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2211-count-collisions-on-a-road) |
 | [2221-check-if-a-parentheses-string-can-be-valid](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2221-check-if-a-parentheses-string-can-be-valid) |
@@ -2335,6 +2337,7 @@ daily leetcode solution available
 | [1628-count-submatrices-with-all-ones](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1628-count-submatrices-with-all-ones) |
 | [1633-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1633-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [1679-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1679-shortest-subarray-to-be-removed-to-make-array-sorted) |
+| [2104-sum-of-subarray-ranges](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3001-apply-operations-to-maximize-score](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/3001-apply-operations-to-maximize-score) |
 | [3181-find-building-where-alice-and-bob-can-meet](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/3181-find-building-where-alice-and-bob-can-meet) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
