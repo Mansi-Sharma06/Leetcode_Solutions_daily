@@ -1107,6 +1107,7 @@ daily leetcode solution available
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3518-smallest-palindromic-rearrangement-ii/) | Hard |
 | [3531-count-covered-buildings](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/3531-count-covered-buildings) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3532-path-existence-queries-in-a-graph-i/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3548-find-the-count-of-good-integers](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/3548-find-the-count-of-good-integers) |
 | [3548-equal-sum-grid-partition-ii](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3548-equal-sum-grid-partition-ii/) | Hard |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
@@ -1328,6 +1329,7 @@ daily leetcode solution available
 | [3501-maximize-active-section-with-trade-ii](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3518-smallest-palindromic-rearrangement-ii/) | Hard |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3569-count-of-substrings-containing-every-vowel-and-k-consonants-ii](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/3569-count-of-substrings-containing-every-vowel-and-k-consonants-ii) |
 | [3606-coupon-code-validator](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/3606-coupon-code-validator) |
@@ -1394,6 +1396,7 @@ daily leetcode solution available
 | [3455-minimum-length-of-string-after-operations](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/3455-minimum-length-of-string-after-operations) |
 | [3493-maximum-number-of-operations-to-move-ones-to-the-end](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/3493-maximum-number-of-operations-to-move-ones-to-the-end) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3518-smallest-palindromic-rearrangement-ii/) | Hard |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3583-count-special-triplets](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/3583-count-special-triplets) |
 | [3629-total-characters-in-string-after-transformations-i](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/3629-total-characters-in-string-after-transformations-i) |
 | [3630-total-characters-in-string-after-transformations-ii](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/3630-total-characters-in-string-after-transformations-ii) |
@@ -1598,6 +1601,7 @@ daily leetcode solution available
 | [3531-count-covered-buildings](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/3531-count-covered-buildings) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
 | [3536-maximum-product-of-two-digits](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3536-maximum-product-of-two-digits/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 | [3567-minimum-absolute-difference-in-sliding-submatrix](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3567-minimum-absolute-difference-in-sliding-submatrix/) | Medium |
 | [3606-coupon-code-validator](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/3606-coupon-code-validator) |
@@ -1712,6 +1716,7 @@ daily leetcode solution available
 | [3445-lexicographically-minimum-string-after-removing-stars](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/3445-lexicographically-minimum-string-after-removing-stars) |
 | [3493-maximum-number-of-operations-to-move-ones-to-the-end](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/3493-maximum-number-of-operations-to-move-ones-to-the-end) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3600-maximize-spanning-tree-stability-with-upgrades](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3600-maximize-spanning-tree-stability-with-upgrades/) | Hard |
 | [3620-maximum-number-of-distinct-elements-after-operations](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/3620-maximum-number-of-distinct-elements-after-operations) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3633-earliest-finish-time-for-land-and-water-rides-i/) | Easy |
