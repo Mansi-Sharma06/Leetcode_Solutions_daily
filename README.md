@@ -1037,6 +1037,7 @@ daily leetcode solution available
 | [2215-finding-3-digit-even-numbers](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2215-finding-3-digit-even-numbers) |
 | [2220-find-all-possible-recipes-from-given-supplies](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2220-find-all-possible-recipes-from-given-supplies) |
 | [2237-longest-palindrome-by-concatenating-two-letter-words](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2237-longest-palindrome-by-concatenating-two-letter-words) |
+| [2262-total-appeal-of-a-string](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2274-keep-multiplying-found-values-by-two](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2274-keep-multiplying-found-values-by-two) |
 | [2295-replace-elements-in-an-array](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2300-construct-string-with-repeat-limit](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2300-construct-string-with-repeat-limit) |
@@ -1262,6 +1263,7 @@ daily leetcode solution available
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2244-number-of-laser-beams-in-a-bank](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2244-number-of-laser-beams-in-a-bank) |
 | [2260-divide-a-string-into-groups-of-size-k](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2260-divide-a-string-into-groups-of-size-k) |
+| [2262-total-appeal-of-a-string](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2292-counting-words-with-a-given-prefix](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2292-counting-words-with-a-given-prefix) |
 | [2300-construct-string-with-repeat-limit](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2300-construct-string-with-repeat-limit) |
 | [2301-match-substring-after-replacement](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -1810,6 +1812,7 @@ daily leetcode solution available
 | [2147-number-of-ways-to-divide-a-long-corridor](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2147-number-of-ways-to-divide-a-long-corridor) |
 | [2164-two-best-non-overlapping-events](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2164-two-best-non-overlapping-events) |
 | [2262-solving-questions-with-brainpower](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2262-solving-questions-with-brainpower) |
+| [2262-total-appeal-of-a-string](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2267-minimum-difference-in-sums-after-removal-of-elements](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2267-minimum-difference-in-sums-after-removal-of-elements) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2395-longest-binary-subsequence-less-than-or-equal-to-k](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/2395-longest-binary-subsequence-less-than-or-equal-to-k) |
