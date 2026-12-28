@@ -554,6 +554,7 @@ daily leetcode solution available
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3942-minimum-operations-to-sort-a-permutation/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1496,6 +1497,7 @@ daily leetcode solution available
 | [3794-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/3794-find-the-minimum-amount-of-time-to-brew-potions) |
 | [3903-smallest-stable-index-i](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3904-smallest-stable-index-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
