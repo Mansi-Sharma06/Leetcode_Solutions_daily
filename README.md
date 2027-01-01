@@ -2030,6 +2030,7 @@ daily leetcode solution available
 | [0033-search-in-rotated-sorted-array](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
+| [0278-first-bad-version](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/0278-first-bad-version/) | Easy |
 | [0611-valid-triangle-number](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/0611-valid-triangle-number) |
 | [0729-my-calendar-i](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/0729-my-calendar-i) |
 | [0731-my-calendar-ii](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/0731-my-calendar-ii) |
@@ -2933,4 +2934,8 @@ daily leetcode solution available
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
