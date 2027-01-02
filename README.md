@@ -1029,6 +1029,7 @@ daily leetcode solution available
 | [1694-make-sum-divisible-by-p](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1694-make-sum-divisible-by-p) |
 | [1715-split-a-string-into-the-max-number-of-unique-substrings](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1715-split-a-string-into-the-max-number-of-unique-substrings) |
 | [1786-count-the-number-of-consistent-strings](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1786-count-the-number-of-consistent-strings) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1813-maximum-erasure-value](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1813-maximum-erasure-value) |
 | [1834-minimum-number-of-people-to-teach](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1834-minimum-number-of-people-to-teach) |
@@ -1243,6 +1244,7 @@ daily leetcode solution available
 | [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1758-minimum-changes-to-make-alternating-binary-string/) | Easy |
 | [1784-check-if-binary-string-has-at-most-one-segment-of-ones](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1784-check-if-binary-string-has-at-most-one-segment-of-ones/) | Easy |
 | [1786-count-the-number-of-consistent-strings](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1786-count-the-number-of-consistent-strings) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1818-maximum-score-from-removing-substrings](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/master/1818-maximum-score-from-removing-substrings) |
 | [1844-replace-all-digits-with-characters](https://github.com/Mansi-Sharma06/Leetcode_Solutions_daily/tree/main/1844-replace-all-digits-with-characters/) | Easy |
